@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Only For You ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<audio id="bgMusic" loop>
+<source src="music.mp3" type="audio/mp3">
+</audio>
+
+<div id="startScreen">
+<h1>Hey Love ❤️</h1>
+<p>I made something for you...</p>
+<button onclick="startQuiz()">Start</button>
+</div>
+
+<div class="container" id="quizBox" style="display:none">
+
+<h2 id="progress"></h2>
+<h1 id="question"></h1>
+
+<div id="answers"></div>
+
+<p id="result"></p>
+
+<button id="nextBtn" onclick="nextQuestion()">Next</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
